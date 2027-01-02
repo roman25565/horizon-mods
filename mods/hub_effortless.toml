@@ -1,9 +1,11 @@
 id = "hub_effortless"
 kind = "native-mod"
-name = "Progress: Building"
+name = "Effortless Building+"
 summary = "A Rust port of Requios's Effortless Building: build modes, mirror, array, radial menu and undo, paid from the inventory, opened per player by the server."
 description = """
-Part of **Progress**, the client mods of the Progress server: install the mod `progress` to get them all at once.
+Works on its own, in single player and on any server that has it too. It is also one of the client mods of the Progress server: the mod `progress` installs them all at once.
+
+In creative mode every build mode is open. In survival the server opens modes per player: an operator (or single player with cheats on) runs `/effortless modes <player> all`, or another server mod does it.
 
 A Rust port of [Effortless Building](https://github.com/Requios/effortless-building) by **Requios** (LGPL-3.0, [Modrinth](https://modrinth.com/mod/effortless-building)), made for the Hub server. The build modes' algorithms and undo/redo are translated from the original's 1.21.1 sources into Rust; no code, textures, sounds or language text of the original are shipped. All credit for the idea and the modes goes to Requios.
 
